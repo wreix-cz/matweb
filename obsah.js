@@ -31,9 +31,11 @@ window.MATES = {
   aktuality: [
     {
       tag: "Novinka",
-      datum: "14. 10. 2026",
-      nadpis: "Spouštíme nový ročník 2026/2027!",
-      text: "Milé holky a kluci, připravte se! Už za chvilku se můžete těšit na novou sérii MATESA, která nás tentokrát zavede na Divoký západ. Čeká nás svět plný dobrodružství, nečekaných událostí a zajímavých příběhů, ve kterých nebude chybět ani spousta zapeklitých příkladů! Už teď se moc těšíme, až se s vámi do tohoto dobrodružství pustíme! Tak si připravte tužky, nasaďte kovbojské klobouky a buďte ve střehu – Divoký západ už na vás čeká a MATESÁCI taky! Novou sérii naleznete již teď na stránce aktuální zadání."
+      datum: "12.12. 2026",
+      nadpis: "Druhá série je tu!",
+      text: "Ahoj, milí Matesáci! Vítáme vás u druhé dobrodružné série! Tentokrát se vydáme na cestu s Tes a Matem, kteří se snaží zachránit svého bratra. Čeká je dlouhá výprava plná překážek, záhad a nečekaných překvapení. V této sérii se můžete těšit na počítání zásob, koní, vzdáleností i telegrafních sloupů. Tak vzhůru za dobrodružstvím a hodně štěstí!"
+
+
     },
     {
       tag: "Přihláška",
