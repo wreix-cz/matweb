@@ -49,12 +49,12 @@ window.MATES = {
   ],
 
   aktualniSerie: {
-    label: "1. série",
+    label: "2. série",
     nadpis: "Nová série je tu!",
-    termin: "20.11.2026",
-    popis: "První série úloh pro ročník 2026/2027 je k dispozici ke stažení. Řešení zasílejte poštou nebo elektronicky do uvedeného termínu",
-    pdfNazev: "MATES 1. série 2026/2027.pdf",
-    pdf: "assets/pdf/2026-2027/mates-1.serie-26-27 (2.1) 1.pdf",
+    termin: "15.1. 2027",
+    popis: "Druhá série úloh pro ročník 2026/2027 je k dispozici ke stažení. Řešení zasílejte poštou nebo elektronicky do uvedeného termínu",
+    pdfNazev: "MATES 2. série 2026/2027.pdf",
+    pdf: "assets/pdf/2026-2027/2.serie-26-27(1).pdf",
     jakOdevzdat: "Řešení zasílejte poštou nebo elektronicky na adresu {email} vždy do uvedeného termínu. Do předmětu uveďte své jméno, školu a třídu."
   },
 
