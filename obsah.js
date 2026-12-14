@@ -71,6 +71,7 @@ window.MATES = {
     {
       rocnik: "2026/2027",
       serie: [
+      { nazev: "1. série", pdf: "assets/pdf/2026-2027/mates-1.serie-26-27 (2.1) 1.pdf, vzorove: "" },
       ]
     },
     {
