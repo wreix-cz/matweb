@@ -33,15 +33,24 @@ window.MATES = {
       tag: "Novinka",
       datum: "12.12. 2026",
       nadpis: "Druhá série je tu!",
-      text: "Ahoj, milí Matesáci! Vítáme vás u druhé dobrodružné série! Tentokrát se vydáme na cestu s Tes a Matem, kteří se snaží zachránit svého bratra. Čeká je dlouhá výprava plná překážek, záhad a nečekaných překvapení. V této sérii se můžete těšit na počítání zásob, koní, vzdáleností i telegrafních sloupů. Tak vzhůru za dobrodružstvím a hodně štěstí!"
+      text: "Ahoj, milí Matesáci! Vítáme Vás u druhé dobrodružné série! Tentokrát se vydáme na cestu s Tes a Matem, kteří se snaží zachránit svého bratra. Čeká je dlouhá výprava plná překážek, záhad a nečekaných překvapení. V této sérii se můžete těšit na počítání zásob, koní, vzdáleností i telegrafních sloupů. Tak vzhůru za dobrodružstvím a hodně štěstí!"
 
+
+    },
+    {
+      tag: "Vzorové řešení",
+      datum: "12.12. 2026",
+      nadpis: "Vzorové řešení pro první sérii",
+      text: "Ahoj Matesáci, zde si můžete podovnat Vaše řešení se správnými výsledky. Hodně štěstí při řešení druhé série! ",
+      pdfNazev: "Vzorové řešení první série",
+      pdf: "assets/pdf/2026-2027/Mates_1_serie_reseni_2311.pdf",
 
     },
     {
       tag: "Přihláška",
       datum: "14. 10. 2026",
       nadpis: "Přihláška 2026/2027",
-      text: "Zdravím! Pokud jste tak ještě neučinili, chtěl bych vás poprosit o vyplnění přihlášky. Prosíme o její vyplnění nejpozději do termínu odeslání 1. série.",
+      text: "Milí Matesáci a rodiče, pokud jste tak ještě neučinili při odevzdávání první série, prosíme Vás o její vyplnění.",
         odkaz: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=wCYuEb6RlkazjOrcQsYQIZxGVggEr1VGheDSPiI6UA9URTVRQlFQWkJCOURUMjFHUVFCUjlVVURCUS4u",
         odkazText: "Vyplnit přihlášku",
     },
