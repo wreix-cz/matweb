@@ -42,8 +42,8 @@ window.MATES = {
       datum: "12.12. 2026",
       nadpis: "Vzorové řešení pro první sérii",
       text: "Ahoj Matesáci, zde si můžete podovnat Vaše řešení se správnými výsledky. Hodně štěstí při řešení druhé série! ",
-      pdfNazev: "Vzorové řešení první série",
-      pdf: "assets/pdf/2026-2027/Mates_1_serie_reseni_2311.pdf",
+        pdfNazev: "Vzorové řešení 1. série.pdf",
+        pdf: "assets/pdf/2026-2027/Mates_1_serie_reseni_2311.pdf",
 
     },
     {
